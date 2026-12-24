@@ -14,9 +14,9 @@ The tens digit increments whenever the units digit rolls over from 9 to 0.
 
 `Clk_Two7Segments.ioc` STM32CubeMX configuration file, containing the microcontroller and peripheral settings. 
 
-| `Clk_Two7Segments.pdsprj` | Proteus project file, containing the circuit simulation. 
+`Clk_Two7Segments.pdsprj` Proteus project file, containing the circuit simulation. 
 
-| `main.c` | C source code developed in Keil MDK-ARM for the STM32F103C8T6 microcontroller. 
+`main.c` C source code developed in Keil MDK-ARM for the STM32F103C8T6 microcontroller. 
 
 ## Hardware
 
