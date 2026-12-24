@@ -37,16 +37,6 @@ The tens digit increments whenever the units digit rolls over from 9 to 0.
 3. When the units digit reaches 9 and rolls over, the tens digit increments by one.
 4. The counting process continues until 99.
 
-## Project Demo
-
-![STM32 Dual 7-Segment Counter Demo](GIF/demo.gif)
-
-## Project Files
-
-- `Code/` - Source code
-- `Proteus/` - Circuit simulation files
-- `GIF/` - Animated project demonstration
-
 ## Key Learning Outcomes
 
 - STM32 microcontroller programming
