@@ -8,6 +8,13 @@ This project implements a two-digit decimal counter using an STM32F103C8T6 micro
 The counter starts at 00 and counts up to 99. The right display shows the units digit (0–9), while the left display shows the tens digit.
 The tens digit increments whenever the units digit rolls over from 9 to 0.
 
+## Project Files Description
+
+| `Animation.gif` | Animated demonstration of the two-digit counter operation and final project result. |
+| `Clk_Two7Segments.ioc` | STM32CubeMX configuration file, containing the microcontroller and peripheral settings. |
+| `Clk_Two7Segments.pdsprj` | Proteus project file, containing the circuit simulation. |
+| `main.c` | C source code developed in Keil MDK-ARM for the STM32F103C8T6 microcontroller. |
+
 ## Hardware
 
 - STM32F103C8T6 microcontroller
